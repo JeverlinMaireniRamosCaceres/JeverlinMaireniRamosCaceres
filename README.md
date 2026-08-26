@@ -81,15 +81,6 @@ Análisis de datos salariales mediante procesos ETL. Limpieza, transformación y
 
 ---
 
-## Estadísticas de GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JeverlinMaireniRamosCaceres&show_icons=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeverlinMaireniRamosCaceres&layout=compact&theme=default" />
-</p>
-
----
-
 <p align="center">
   <a href="https://www.linkedin.com/in/jeverlinramos">LinkedIn</a> ·
   <a href="mailto:jeverlinramos@gmail.com">Email</a>
